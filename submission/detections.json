@@ -1,0 +1,21 @@
+{
+  "image": "assets/fruit_sample.jpg",
+  "image_size_wh": [1115, 350],
+  "counts": {"apple": 5, "orange": 4},
+  "source": {
+    "url": "https://www.heartlandntbc.org/wp-content/uploads/2024/10/1_TB-Dose-Counting-Completion-of-Treatment.pdf#page=31",
+    "credit": "Unknown author; the source slide states CC BY-SA.",
+    "note": "Cropped from slide 31 for this demonstration; fruit boxes were visually checked because several fruit overlap."
+  },
+  "detections": [
+    {"id": "A1", "class": "apple", "bbox_xyxy": [18, 171, 198, 310], "center_xy": [105, 242]},
+    {"id": "A2", "class": "apple", "bbox_xyxy": [145, 75, 328, 232], "center_xy": [236, 150]},
+    {"id": "A3", "class": "apple", "bbox_xyxy": [190, 180, 389, 325], "center_xy": [286, 254]},
+    {"id": "A4", "class": "apple", "bbox_xyxy": [267, 143, 398, 260], "center_xy": [333, 197]},
+    {"id": "A5", "class": "apple", "bbox_xyxy": [304, 155, 462, 300], "center_xy": [405, 226]},
+    {"id": "O1", "class": "orange", "bbox_xyxy": [634, 126, 778, 288], "center_xy": [704, 206]},
+    {"id": "O2", "class": "orange", "bbox_xyxy": [647, 140, 903, 317], "center_xy": [777, 230]},
+    {"id": "O3", "class": "orange", "bbox_xyxy": [730, 18, 953, 168], "center_xy": [842, 92]},
+    {"id": "O4", "class": "orange", "bbox_xyxy": [856, 130, 1078, 302], "center_xy": [968, 216]}
+  ]
+}
